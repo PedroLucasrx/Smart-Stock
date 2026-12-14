@@ -1,0 +1,35 @@
+
+# =========================
+# Java / Spring Boot
+# =========================
+backend/target/
+backend/.idea/
+backend/*.iml
+
+# =========================
+# Angular / Node
+# =========================
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/coverage/
+
+# =========================
+# IDEs
+# =========================
+.idea/
+.vscode/
+*.iml
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Operating System
+# =========================
+.DS_Store
+Thumbs.db
