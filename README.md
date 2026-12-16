@@ -78,7 +78,7 @@ Frontend: http://localhost:4200
 
 ## Environment Variables
 
-Not configured yet.
+[Environment Variables Example](.env.example)
 
 ## Running Tests
 

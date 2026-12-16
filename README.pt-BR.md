@@ -80,7 +80,7 @@ http://localhost:4200
 
 ## Variáveis de ambiente
 
-Ainda não configuradas.
+[Exemplo das variaveis de ambiente](.env.example)
 
 ## Como executar os testes
 
