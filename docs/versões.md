@@ -16,3 +16,9 @@
 ### Criação da migration V1 com as 8 tabelas iniciais, relacionamentos e restrições de integridade
 ### Criação de classes vazias para as 8 tabelas iniciais
 ### Teste para verificar se as entidades criadas correspondem exatamente ao esquema criado pelo PostgreSQL.
+
+## V 0.4
+### Adição das dependências do Testcontainers
+### Criação de teste de integração utilizando PostgreSQL em container temporário
+### Validação da execução das migrations do Flyway e criação das oito tabelas
+### Verificação da inicialização do contexto Spring com PostgreSQL
