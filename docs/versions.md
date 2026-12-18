@@ -21,3 +21,8 @@
 ### Creation of an integration test using PostgreSQL in a temporary container
 ### Validation of Flyway migrations and creation of the eight tables
 ### Verification of Spring application context initialization with PostgreSQL
+
+## V 0.4.2
+### Creation of documentation for the entity-relationship model
+### Documentation of modeling decisions regarding pricing, quantities, and the product-supplier relationship
+### Inclusion of an AI usage disclosure in the documentation

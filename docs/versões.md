@@ -22,3 +22,8 @@
 ### Criação de teste de integração utilizando PostgreSQL em container temporário
 ### Validação da execução das migrations do Flyway e criação das oito tabelas
 ### Verificação da inicialização do contexto Spring com PostgreSQL
+
+## V 0.4.2
+### Criação da documentação do modelo de entidades e relacionamentos
+### Documentação das decisões de modelagem sobre preços, quantidades e relacionamento produto-fornecedor
+### Inclusão da declaração de uso de IA na documentação
