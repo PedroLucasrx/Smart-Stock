@@ -26,3 +26,9 @@
 ### Creation of documentation for the entity-relationship model
 ### Documentation of modeling decisions regarding pricing, quantities, and the product-supplier relationship
 ### Inclusion of an AI usage disclosure in the documentation
+
+## V 0.5
+### Implementation of the eight JPA entities corresponding to the database tables
+### Mapping of relationships between entities
+### Implementation of the eight repositories using Spring Data JPA
+### Validation of entity mappings and repositories through build tests

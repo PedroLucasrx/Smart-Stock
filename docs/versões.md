@@ -27,3 +27,9 @@
 ### Criação da documentação do modelo de entidades e relacionamentos
 ### Documentação das decisões de modelagem sobre preços, quantidades e relacionamento produto-fornecedor
 ### Inclusão da declaração de uso de IA na documentação
+
+## V 0.5
+### Implementação das oito entidades JPA correspondentes às tabelas do banco de dados
+### Mapeamento dos relacionamentos entre as entidades
+### Implementação dos oito repositories utilizando Spring Data JPA
+### Validação dos mapeamentos e repositories com testes de build
