@@ -32,3 +32,14 @@
 ### Mapping of relationships between entities
 ### Implementation of the eight repositories using Spring Data JPA
 ### Validation of entity mappings and repositories through build tests
+
+## V 1.0
+### Implementation of REST endpoints for creating, retrieving by ID, and listing Category, Supplier, Product, and Customer resources
+### Creation of request and response DTOs for data transfer between application layers
+### Implementation of input validation using Jakarta Bean Validation
+### Implementation of global exception handling with standardized HTTP responses
+### Configuration of BCrypt password encoding for customers before persistence
+### Implementation of unit tests for the four services using JUnit 5 and Mockito
+### Implementation of controller tests using MockMvc
+### Expansion of integration tests to validate entity persistence, JPA relationships, and custom repository methods
+### Creation of test suite documentation in English and Portuguese

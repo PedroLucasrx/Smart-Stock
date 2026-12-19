@@ -33,3 +33,14 @@
 ### Mapeamento dos relacionamentos entre as entidades
 ### Implementação dos oito repositories utilizando Spring Data JPA
 ### Validação dos mapeamentos e repositories com testes de build
+
+## V 1.0
+### Implementação dos endpoints REST de criação, consulta por ID e listagem para Category, Supplier, Product e Customer
+### Criação de DTOs de requisição e resposta para transferência de dados entre as camadas da aplicação
+### Implementação da validação dos dados de entrada utilizando Jakarta Bean Validation
+### Implementação do tratamento global de exceções com respostas HTTP padronizadas
+### Configuração do BCrypt para codificação das senhas dos clientes antes da persistência
+### Implementação dos testes unitários dos quatro services utilizando JUnit 5 e Mockito
+### Implementação dos testes dos controllers utilizando MockMvc
+### Expansão dos testes de integração para validar a persistência das entidades, relacionamentos JPA e métodos personalizados dos repositories
+### Criação da documentação das suítes de testes em português e inglês
