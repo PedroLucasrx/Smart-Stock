@@ -1,0 +1,28 @@
+
+<h1>Produtos</h1>
+
+<p>Gerenciamento de produtos do SmartStock.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>SKU</th>
+      <th>Nome</th>
+      <th>Preço</th>
+      <th>Estoque</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr *ngFor="let product of products">
+      <td>{{ product.id }}</td>
+      <td>{{ product.sku }}</td>
+      <td>{{ product.name }}</td>
+      <td>{{ product.price | currency:'BRL' }}</td>
+      <td>{{ product.quantityOnHand }}</td>
+      <td>{{ product.active ? 'Ativo' : 'Inativo' }}</td>
+    </tr>
+  </tbody>
+</table>

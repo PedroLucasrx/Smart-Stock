@@ -44,3 +44,17 @@
 ### Implementação dos testes dos controllers utilizando MockMvc
 ### Expansão dos testes de integração para validar a persistência das entidades, relacionamentos JPA e métodos personalizados dos repositories
 ### Criação da documentação das suítes de testes em português e inglês
+
+## V 1.1
+### Inicialização do projeto frontend utilizando Angular com arquitetura Standalone
+### Configuração do ambiente de desenvolvimento com Node.js 20 e Angular CLI 17
+### Implementação da rota inicial `/products` com redirecionamento automático da rota raiz
+### Criação do componente de produtos (`ProductsComponent`)
+### Criação da interface TypeScript `Product` para representação dos dados retornados pela API
+### Configuração do HttpClient para comunicação com o backend
+### Implementação do `ProductService` com métodos para listagem e consulta de produtos por ID
+### Configuração dos ambientes de desenvolvimento e produção para centralização da URL da API
+### Integração do frontend Angular com os endpoints REST de produtos do backend
+### Implementação da listagem de produtos com dados obtidos diretamente da API
+### Configuração global de CORS no backend para permitir requisições originadas do frontend Angular
+### Validação da comunicação entre frontend e backend por meio de requisições HTTP
