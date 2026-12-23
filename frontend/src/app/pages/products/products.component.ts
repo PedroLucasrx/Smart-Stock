@@ -16,15 +16,29 @@ export class ProductsComponent implements OnInit {
 
   products: Product[] = [];
 
+  loading = false;
+  errorMessage: string | null = null;
+
   constructor(private productService: ProductService) {}
 
   ngOnInit(): void {
+    this.loadProducts();
+  }
+
+  loadProducts(): void {
+    this.loading = true;
+    this.errorMessage = null;
+
     this.productService.getAll().subscribe({
       next: (products) => {
         this.products = products;
+        this.loading = false;
       },
       error: (error) => {
         console.error('Error loading products:', error);
+
+        this.errorMessage = 'Não foi possível carregar os produtos. Tente novamente.';
+        this.loading = false;
       }
     });
   }

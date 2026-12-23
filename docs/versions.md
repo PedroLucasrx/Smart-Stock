@@ -57,3 +57,7 @@
 ### Implementation of the product listing using data retrieved directly from the API
 ### Global CORS configuration in the backend to allow requests originating from the Angular frontend
 ### Validation of frontend-backend communication through HTTP requests
+
+## V 1.2
+### Implementation of loading, error, and empty states on the products page
+### Validation of product display using data registered in PostgreSQL through the integration between Angular and the REST API

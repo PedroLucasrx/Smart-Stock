@@ -58,3 +58,7 @@
 ### Implementação da listagem de produtos com dados obtidos diretamente da API
 ### Configuração global de CORS no backend para permitir requisições originadas do frontend Angular
 ### Validação da comunicação entre frontend e backend por meio de requisições HTTP
+
+## V 1.2
+### Implementação dos estados de carregamento, erro e lista vazia na tela de produtos
+### Validação da exibição de produtos cadastrados no PostgreSQL por meio da integração entre Angular e API REST

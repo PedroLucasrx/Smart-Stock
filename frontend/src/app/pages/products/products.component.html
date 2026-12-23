@@ -3,26 +3,50 @@
 
 <p>Gerenciamento de produtos do SmartStock.</p>
 
-<table>
-  <thead>
-    <tr>
-      <th>ID</th>
-      <th>SKU</th>
-      <th>Nome</th>
-      <th>Preço</th>
-      <th>Estoque</th>
-      <th>Status</th>
-    </tr>
-  </thead>
+<!-- Loading -->
+<div *ngIf="loading">
+  <p>Carregando produtos...</p>
+</div>
 
-  <tbody>
-    <tr *ngFor="let product of products">
-      <td>{{ product.id }}</td>
-      <td>{{ product.sku }}</td>
-      <td>{{ product.name }}</td>
-      <td>{{ product.price | currency:'BRL' }}</td>
-      <td>{{ product.quantityOnHand }}</td>
-      <td>{{ product.active ? 'Ativo' : 'Inativo' }}</td>
-    </tr>
-  </tbody>
-</table>
+<!-- Error -->
+<div *ngIf="!loading && errorMessage">
+  <p>{{ errorMessage }}</p>
+
+  <button (click)="loadProducts()">
+    Tentar novamente
+  </button>
+</div>
+
+<!-- Empty state -->
+<div *ngIf="!loading && !errorMessage && products.length === 0">
+  <p>Nenhum produto cadastrado.</p>
+</div>
+
+<!-- Products list -->
+<div *ngIf="!loading && !errorMessage && products.length > 0">
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>SKU</th>
+        <th>Nome</th>
+        <th>Preço</th>
+        <th>Estoque</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let product of products">
+        <td>{{ product.id }}</td>
+        <td>{{ product.sku }}</td>
+        <td>{{ product.name }}</td>
+        <td>{{ product.price | currency:'BRL' }}</td>
+        <td>{{ product.quantityOnHand }}</td>
+        <td>{{ product.active ? 'Ativo' : 'Inativo' }}</td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
